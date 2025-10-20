@@ -1,0 +1,18 @@
+body{
+    color:rgb(250, 245, 245);
+    background: rgba(10, 10, 10, 0.662);
+   margin: 0px;
+   body {
+   
+    font-family: "Chakra Petch", sans-serif;
+} 
+} 
+header {border-bottom:solid 5px rgb(72, 205, 253);
+    padding: 20px;
+    font-size 32px;
+    color :rgb(40, 218, 227)
+}
+section{ 
+    background: rgb(2, 12, 18);
+
+}
